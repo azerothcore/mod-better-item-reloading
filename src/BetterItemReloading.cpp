@@ -1,4 +1,6 @@
+#include "Bag.h"
 #include "Chat.h"
+#include "ObjectMgr.h"
 #include "Player.h"
 #include "Opcodes.h"
 #include "RaceMgr.h"
