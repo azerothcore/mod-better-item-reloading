@@ -1,5 +1,6 @@
 #include "Bag.h"
 #include "Chat.h"
+#include "DatabaseEnv.h"
 #include "ObjectMgr.h"
 #include "Player.h"
 #include "Opcodes.h"
